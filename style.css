@@ -6,3 +6,12 @@
 html{
     scroll-behavior: smooth;
 }
+carousel-inner{
+    height: 300px;
+    
+}
+.carousel-item{
+    background-color: #c9b9b9;
+    border: 5px solid red;
+   
+}
