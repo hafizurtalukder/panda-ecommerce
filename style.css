@@ -6,12 +6,14 @@
 html{
     scroll-behavior: smooth;
 }
+.orange-background{
+    background-color: #c9b9b9;
+}
 carousel-inner{
     height: 300px;
-    
+    items-align: center;
 }
 .carousel-item{
-    background-color: #c9b9b9;
-    border: 5px solid red;
+    padding: 30px 20px;
    
 }
